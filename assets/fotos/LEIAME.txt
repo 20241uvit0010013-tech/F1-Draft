@@ -1,0 +1,1 @@
+Coloque aqui as fotos locais (png/jpg/webp) e referencie em lib/data/fotos.dart

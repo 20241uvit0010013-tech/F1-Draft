@@ -1,0 +1,5 @@
+{
+  "editor.formatOnSave": true,
+  "dart.lineLength": 110,
+  "[dart]": { "editor.rulers": [110], "editor.selectionHighlight": false }
+}

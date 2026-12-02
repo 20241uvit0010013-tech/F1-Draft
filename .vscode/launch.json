@@ -1,0 +1,8 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Grid Draft (debug)", "request": "launch", "type": "dart" },
+    { "name": "Grid Draft (profile)", "request": "launch", "type": "dart", "flutterMode": "profile" },
+    { "name": "Grid Draft (release)", "request": "launch", "type": "dart", "flutterMode": "release" }
+  ]
+}
